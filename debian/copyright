@@ -1,5 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: negotiator
+Source: 
+ https://registry.npmjs.org/@types/negotiator
 
 Files: *
 Copyright: 2012-2014, Federico Romero <federico.romero@outboxlabs.com>,
@@ -10,7 +12,11 @@ License: Expat
 Files: debian/*
 Copyright: 2013-2014, Jérémy Lal <kapouer@melix.org
  2017, Pirate Praveen <praveen@debian.org>
- 2019, Xavier Guimard <yadd@debian.org>
+ 2019, Yadd <yadd@debian.org>
+License: Expat
+
+Files: types-*/*
+Copyright: Microsoft Corporation
 License: Expat
 
 License: Expat
